@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sub_trainings",
+  "info": {
+    "singularName": "sub-training",
+    "pluralName": "sub-trainings",
+    "displayName": "Sub Training"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "integer"
+    },
+    "certificate": {
+      "type": "boolean"
+    },
+    "trainers": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::trainer.trainer",
+      "inversedBy": "sub_trainings"
+    },
+    "product": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::training.training",
+      "inversedBy": "sub_trainings"
+    },
+    "pillar": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::pillar.pillar",
+      "inversedBy": "sub_trainings"
+    },
+    "slug": {
+      "type": "string"
+    }
+  }
+}

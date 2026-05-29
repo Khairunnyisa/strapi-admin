@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About "
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "class": {
+      "type": "integer"
+    },
+    "students": {
+      "type": "integer"
+    },
+    "enterprise": {
+      "type": "integer"
+    },
+    "vision": {
+      "type": "string"
+    },
+    "mission": {
+      "type": "text"
+    },
+    "history": {
+      "type": "string"
+    }
+  }
+}
